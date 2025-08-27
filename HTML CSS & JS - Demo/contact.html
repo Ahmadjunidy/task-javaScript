@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Ensures the page is responsive on all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Shop</title>
+
+    <!-- External CSS file link -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===== HEADER SECTION ===== -->
+    <header>
+        <!-- Website Logo -->
+        <img id="logo" src="images/logo-removebg-preview.png" alt="logo" width="150" height="150">
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul class="menuLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <main>
+        <!-- Contact Form Section -->
+        <div class="form-section">
+            <form class="contact-form">
+                
+                <!-- Full Name Input -->
+                <label for="fullname">Full Name</label>
+                <!-- pattern="[A-Za-z\s]+" allows only letters and spaces -->
+                <input id="fullName" type="text" placeholder="Enter your name" pattern="[A-Za-z\s]+" title="Only letters are allowed">
+
+                <!-- Email Input -->
+                <label for="email">Email</label>
+                <!-- type="email" validates email format -->
+                <input type="email" id="email" placeholder="Enter your email" >
+
+                <!-- City Dropdown -->
+                <label for="city">City</label>
+                <select name="city" id="city">
+                    <option value="select">Select .. </option>
+                    <option value="Irbid">Irbid</option>
+                    <option value="Amman">Amman</option>
+                    <option value="Ajloun">Ajloun</option>
+                </select>
+
+                <label for="">Upload Image</label>
+                <input type="file" accept="image/*">
+
+                <label for="">Upload File</label>
+                <input type="file" accept=".pdf">
+
+                <!-- Message Textarea -->
+                <label for="msg">Message</label>
+                <!-- minlength & maxlength control message size -->
+                <textarea rows="5" minlength="5" maxlength="500" id="msg" placeholder="Enter your message" ></textarea>
+
+                <!-- Submit Button -->
+                <button id="btn">Submit</button>
+            </form>
+        </div>
+    </main>
+
+    <!-- ===== FOOTER SECTION ===== -->
+    <footer>
+        <div class="footer-content">
+
+            <!-- About Section -->
+            <div class="footer-section about">
+                <h4>About Our Shop</h4>
+                <p>Your one-stop destination for the latest smartphones at unbeatable prices. We offer fast delivery and excellent customer support.</p>
+            </div>
+
+            <!-- Quick Links Section -->
+            <div class="footer-section links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Information -->
+            <div class="footer-section contact">
+                <h4>Contact Us</h4>
+                <p>Email: support@ourshop.com</p>
+                <p>Phone: +962-7-9000-1234</p>
+                <p>Location: Irbid, Jordan</p>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 Our Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="javascript.js"></script>
+</body>
+</html>

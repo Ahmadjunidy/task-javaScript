@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <!-- Ensures the page is displayed correctly on all devices -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Shop</title>
+
+    <!-- 1. External CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- AOS Library for animations on scroll -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+    <!-- ===== Header Section ===== -->
+    <header>
+        <!-- Website Logo -->
+        <img onmouseover="onMouse()" onmouseout="onMouseOut()" id="logo" src="images/logo-removebg-preview.png" alt="logo" width="150" height="150">
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul class="menuLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#our-product">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ===== Main Content ===== -->
+    <main>
+        <!-- Main Image and Intro Paragraph -->
+        <div class="container">
+            <img src="images/pexels-karolina-grabowska-5632371.jpg" alt="Main shop image" class="mainImg">
+            <p class="mainP" id="mainPID">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam voluptate magnam delectus
+                quod ullam laboriosam et dolorum nulla ab assumenda placeat repellat odit, minus amet unde qui eum
+                pariatur officia.
+            </p>
+        </div>
+
+        <!-- ===== Products Section ===== -->
+        <section id="our-product" class="our-product container">
+            <h2 id="h2">Our Products</h2>
+
+            <!-- Flexbox Container for Products -->
+            <div class="flexboxContainer">
+
+                <!-- Product Item -->
+                <div class="product" data-aos="flip-left">
+                    <img src="images/pexels-laurachouette-218950.jpg" id="test" width="200" height="200">
+                    <h3>iPhone 15 Pro</h3>
+                    <p id="removeP"><b>Description:</b> The latest iPhone with A17 Pro chip, 6.1" OLED display, and advanced
+                        triple-camera system.</p>
+                    <p><b>Price:</b> $999</p>
+                </div>
+
+                <!-- You can duplicate the product div to add more products -->
+                <!-- Example repeated products for demo purposes -->
+                <div class="product" data-aos="flip-left">
+                    <img src="images/pexels-laurachouette-21008950.jpg" alt="iPhone 15 Pro" width="200" height="200">
+                    <h3>iPhone 15 Pro</h3>
+                    <p><b>Description:</b> The latest iPhone with A17 Pro chip, 6.1" OLED display, and advanced
+                        triple-camera system.</p>
+                    <p><b>Price:</b> $999</p>
+                </div>
+
+                <!-- Repeat products as needed -->
+                <!-- ... (More product cards here) ... -->
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Footer Section ===== -->
+    <footer>
+        <div class="footer-content">
+
+            <!-- About Section -->
+            <div class="footer-section about">
+                <h4>About Our Shop</h4>
+                <p>Your one-stop destination for the latest smartphones at unbeatable prices. We offer fast delivery and
+                    excellent customer support.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="product.html">Products</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="footer-section contact">
+                <h4>Contact Us</h4>
+                <p>Email: support@ourshop.com</p>
+                <p>Phone: +962-7-9000-1234</p>
+                <p>Location: Irbid, Jordan</p>
+            </div>
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+            <p>&copy; 2025 Our Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ===== JavaScript Files ===== -->
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Initialize AOS animations
+        AOS.init();
+    </script>
+    <script src="javascript.js"></script>
+</body>
+
+</html>
